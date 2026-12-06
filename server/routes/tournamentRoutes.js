@@ -1,0 +1,10 @@
+import { Router } from 'express';
+import { createTournament, deleteTournament, getTournament, getTournaments, updateTournament } from '../controllers/tournamentController.js';
+import { requireAuth, requireRole } from '../middleware/auth.js';
+const router = Router();
+router.get('/', getTournaments);
+router.get('/:id', getTournament);
+router.post('/', requireAuth, requireRole('organizer', 'admin'), createTournament);
+router.put('/:id', requireAuth, requireRole('organizer', 'admin'), updateTournament);
+router.delete('/:id', requireAuth, requireRole('organizer', 'admin'), deleteTournament);
+export default router;

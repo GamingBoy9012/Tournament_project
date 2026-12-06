@@ -1,0 +1,317 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=DM+Sans:wght@400;500;700&display=swap");
+
+/* Original Tournament Hub color palette */
+
+:root {
+    --ink: #161a33;
+    --muted: #5f6683;
+    --line: #dde1f0;
+    --blue: #262a7a;
+    --blue-dark: #171a52;
+    --bg: #f2f4fa;
+    --white: #ffffff;
+    --danger: #c62f3b;
+
+    --amber: #ffb81c;
+    --amber-dark: #e09b00;
+    --indigo: #262a7a;
+    --indigo-deep: #171a52;
+}
+
+/* Global styling */
+
+body {
+    font-family: "DM Sans", system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.55;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Bricolage Grotesque", "DM Sans", sans-serif;
+}
+
+/* Navigation */
+
+.navbar {
+    background: var(--indigo-deep);
+    border-bottom: none;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, .2);
+}
+
+.brand {
+    color: #ffffff;
+}
+
+.brand-mark {
+    background: var(--amber);
+    color: var(--indigo-deep);
+}
+
+.nav-link {
+    color: #d9dcf5;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background: rgba(255, 184, 28, .18);
+    color: var(--amber);
+}
+
+.user-pill {
+    color: #d9dcf5;
+}
+
+/* Buttons */
+
+.btn {
+    border-radius: 10px;
+    transition: background .15s, transform .1s;
+}
+
+.btn-primary {
+    background: var(--indigo);
+    border-color: var(--indigo);
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background: var(--indigo-deep);
+}
+
+.btn-secondary {
+    background: #ffffff;
+    border-color: var(--line);
+    color: var(--indigo);
+}
+
+.btn-secondary:hover {
+    background: #e9ebfb;
+}
+
+.btn-ghost {
+    background: transparent;
+    border-color: var(--line);
+    color: #ffffff;
+}
+
+.btn-ghost:hover {
+    background: var(--indigo);
+}
+
+.btn-danger {
+    background: transparent;
+    border-color: var(--line);
+    color: #ffffff;
+}
+
+.btn-danger:hover {
+    background: var(--indigo);
+}
+
+/* Primary accent buttons */
+
+.btn.accent,
+.btn-accent {
+    background: var(--amber);
+    border-color: var(--amber);
+    color: var(--indigo-deep);
+}
+
+.btn.accent:hover,
+.btn-accent:hover {
+    background: var(--amber-dark);
+    border-color: var(--amber-dark);
+}
+
+/* Hero section */
+
+.hero {
+    background: linear-gradient(
+        135deg,
+        var(--indigo) 0%,
+        var(--indigo-deep) 100%
+    );
+    color: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 8px 24px rgba(23, 26, 82, .12);
+}
+
+.hero h1 span {
+    color: var(--amber);
+}
+
+.hero-copy > p {
+    color: #c9cdf2;
+}
+
+.hero-card {
+    background: linear-gradient(
+        135deg,
+        var(--indigo),
+        var(--indigo-deep)
+    );
+    box-shadow: 0 8px 24px rgba(23, 26, 82, .15);
+}
+
+.hero-card p {
+    color: #c9cdf2;
+}
+
+.mini-stats span {
+    background: rgba(255, 255, 255, .1);
+}
+
+/* Feature and content cards */
+
+.feature,
+.tournament-card,
+.panel,
+.detail-card,
+.registration,
+.empty,
+.auth-card {
+    border-color: var(--line);
+    box-shadow: 0 1px 2px rgba(23, 26, 82, .06),
+                0 8px 24px rgba(23, 26, 82, .08);
+}
+
+.feature,
+.tournament-card {
+    border-radius: 14px;
+}
+
+.feature b,
+.game {
+    color: var(--indigo);
+}
+
+.feature h3 {
+    color: var(--ink);
+}
+
+.feature p,
+.tournament-card p {
+    color: var(--muted);
+}
+
+/* Tournament status */
+
+.status.upcoming {
+    background: #e9ebfb;
+    color: var(--indigo);
+}
+
+.status.ongoing {
+    background: #e9f8ef;
+    color: #21874a;
+}
+
+.status.completed,
+.status.cancelled {
+    background: #eef0f3;
+    color: var(--muted);
+}
+
+/* Forms */
+
+input,
+textarea,
+select {
+    border: 1.5px solid var(--line);
+    border-radius: 10px;
+    font-family: "DM Sans", sans-serif;
+    background: #ffffff;
+    color: var(--ink);
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: var(--indigo);
+    box-shadow: 0 0 0 4px rgba(38, 42, 122, .14);
+}
+
+label {
+    color: var(--ink);
+}
+
+/* Links and accents */
+
+a {
+    color: var(--indigo);
+}
+
+.form-footer a {
+    color: var(--indigo);
+}
+
+/* Alerts */
+
+.alert.error {
+    background: #fdecee;
+    border-color: #f3cccc;
+    color: var(--danger);
+}
+
+/* Tables */
+
+.table-wrap {
+    box-shadow: 0 1px 2px rgba(23, 26, 82, .06),
+                0 8px 24px rgba(23, 26, 82, .08);
+}
+
+th {
+    background: #f7f8fc;
+    color: var(--muted);
+}
+
+/* Footer */
+
+.footer {
+    color: var(--muted);
+}
+
+/* Responsive adjustments */
+
+@media (max-width: 850px) {
+    .navbar {
+        background: var(--indigo-deep);
+    }
+}
+
+@media (max-width: 520px) {
+    .hero {
+        border-radius: 14px;
+    }
+}
+/* Fix hero content spacing */
+.hero {
+  padding: 40px !important;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.hero-copy {
+  min-width: 0;
+  padding: 0;
+}
+
+.hero h1 {
+  margin-top: 0;
+}
+
+@media (max-width: 850px) {
+  .hero {
+    padding: 28px !important;
+  }
+}
+
+@media (max-width: 520px) {
+  .hero {
+    padding: 22px !important;
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "tournament-hub-client",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": { "dev": "vite", "build": "vite build", "preview": "vite preview", "test:unit": "vitest run", "test:e2e": "cypress run" },
+  "dependencies": { "react": "^19.1.0", "react-dom": "^19.1.0", "react-router-dom": "^7.9.5" },
+  "devDependencies": {
+    "cypress": "^15.4.0", "vitest": "^3.2.4", "@vitejs/plugin-react": "^4.4.1", "vite": "^6.3.5" }
+}
